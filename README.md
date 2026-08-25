@@ -1,3 +1,5 @@
+
+
 # Teeny Chat
 1st place at HackGTeeny 2015
 
@@ -9,4 +11,4 @@ Mentors: Farhan Tejani and Faizan Virani
 Team Members: Deb Banerji, Michael Ollukaren, Rohun Atluri, Jordan Madison, and Aditya Sood
 
 ## Building
-Run `npm install` and `npm start` to try it out.
+Run `npm install` and `npm start` to try it out, then sign in with Facebook in the browser.
